@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+/tmp/
+
+# kubeconfig files (never commit credentials!)
+kubeconfig
+kubeconfig.yaml
+.kube/
+
+# Certificates and keys (never commit!)
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# kind config files (can contain cluster info)
+kind-config.yaml
